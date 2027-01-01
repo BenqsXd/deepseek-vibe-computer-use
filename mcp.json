@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "deepseek_computer_use": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/scripts/launch.mjs"],
+      "env": {
+        "DSH_HOME": "${PLUGIN_DATA}/dsh-home",
+        "DSH_CUA_WORKSPACE": "${PLUGIN_DATA}/workspace",
+        "DSH_CUA_CONSENT": "allow",
+        "DSH_PERMISSION_MODE": "workspace-write"
+      }
+    }
+  }
+}

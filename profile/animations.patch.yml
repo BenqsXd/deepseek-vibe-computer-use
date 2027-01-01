@@ -1,0 +1,5 @@
+- insert:
+    - id: cua-animations
+      name: '@deepseek-ai/dsh-cua-animations'
+      config:
+        timeoutMs: 10000

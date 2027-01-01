@@ -1,0 +1,14 @@
+{
+  "name": "deepseek-vibe-computer-use",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:runtime": "node scripts/install-runtime.mjs",
+    "test": "node tests/run-tests.mjs",
+    "test:desktop": "node tests/run-tests.mjs --desktop",
+    "test:smoke": "node tests/mcp-smoke.mjs",
+    "test:animator": "node tests/animator-native.mjs --skip-overlays",
+    "test:discovery": "node tests/desktop-discovery.mjs"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "vibe-deepseek-computer-use-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned DeepSeek Harness Computer Use runtime for the Mistral Vibe plugin.",
+  "engines": {
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.4.1-alpha.1",
+    "node": "24.22.3"
+  }
+}

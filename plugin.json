@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "deepseek-computer-use",
+  "version": "1.0.0",
+  "description": "Desktop automation for Mistral Vibe powered by DeepSeek Harness, with native MCP tools, a TypeScript cua API, accessibility trees, screenshots, and pointer and window-border feedback.",
+  "keywords": ["computer-use", "deepseek", "desktop-automation", "mcp", "mistral-vibe", "typescript", "ui-automation"],
+  "homepage": "https://github.com/BenqsXd/deepseek-vibe-computer-use",
+  "repository": "https://github.com/BenqsXd/deepseek-vibe-computer-use",
+  "extensions": {
+    "ai.mistral.vibe": {
+      "schemaVersion": 1,
+      "displayName": "Deepseek Vibe Computer Use",
+      "toolNamespace": "deepseekComputerUse",
+      "toolOverrides": {
+        "cua_get_api_reference": {
+          "exposure": "direct_and_programmatic"
+        },
+        "cua_run_code": {
+          "exposure": "direct_and_programmatic"
+        },
+        "cua_reset": {
+          "exposure": "direct_and_programmatic"
+        }
+      }
+    }
+  }
+}

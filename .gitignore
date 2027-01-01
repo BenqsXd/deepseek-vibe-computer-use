@@ -1,0 +1,7 @@
+# Optional development fallback; installed runtime lives under PLUGIN_DATA.
+runtime/node_modules/
+runtime/dotnet/
+tests/.state/
+tests/fixture/*.exe
+*.log
+.DS_Store
